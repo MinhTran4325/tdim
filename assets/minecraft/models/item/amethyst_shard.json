@@ -1,0 +1,86 @@
+{
+	"format_version": "26.3",
+	"credit": "Made with Blockbench",
+	"textures": {
+		"0": "item/amethyst_shard",
+		"particle": "item/amethyst_shard"
+	},
+	"elements": [
+		{
+			"from": [7, 4, 7],
+			"to": [9, 12, 9],
+			"rotation": {"angle": 0, "axis": "y", "origin": [7, 4, 7]},
+			"faces": {
+				"north": {"uv": [2, 2, 4, 10], "texture": "#0"},
+				"east": {"uv": [0, 2, 2, 10], "texture": "#0"},
+				"south": {"uv": [6, 2, 8, 10], "texture": "#0"},
+				"west": {"uv": [4, 2, 6, 10], "texture": "#0"},
+				"up": {"uv": [4, 2, 2, 0], "texture": "#0"},
+				"down": {"uv": [6, 0, 4, 2], "texture": "#0"}
+			}
+		},
+		{
+			"from": [6, 11.8284, 7.001],
+			"to": [7.41421, 13.2426, 8.999],
+			"rotation": {"angle": 45, "axis": "z", "origin": [8, 13.8284, 8.001]},
+			"faces": {
+				"north": {"uv": [10.2929, 2.2929, 11.70711, 3.7071], "texture": "#0"},
+				"east": {"uv": [8, 2.2929, 9.998, 3.7071], "texture": "#0"},
+				"south": {"uv": [14.2929, 2.2929, 15.70711, 3.7071], "texture": "#0"},
+				"up": {"uv": [10.2929, 0, 11.70711, 1.998], "texture": "#0"}
+			}
+		},
+		{
+			"from": [7, 3.5, 7],
+			"to": [9, 5.5, 9],
+			"rotation": {"x": 30, "y": 60, "z": 123, "origin": [8, 4.5, 8]},
+			"faces": {
+				"north": {"uv": [2, 12, 4, 14], "texture": "#0"},
+				"east": {"uv": [0, 12, 2, 14], "texture": "#0"},
+				"south": {"uv": [6, 12, 8, 14], "texture": "#0"},
+				"west": {"uv": [4, 12, 6, 14], "texture": "#0"},
+				"up": {"uv": [4, 12, 2, 10], "texture": "#0"},
+				"down": {"uv": [6, 10, 4, 12], "texture": "#0"}
+			}
+		}
+	],
+	"gui_light": "front",
+	"display": {
+		"thirdperson_righthand": {
+			"rotation": [0, 30, 0],
+			"scale": [0.8, 0.8, 0.8]
+		},
+		"thirdperson_lefthand": {
+			"rotation": [0, 30, 0],
+			"scale": [0.8, 0.8, 0.8]
+		},
+		"firstperson_righthand": {
+			"rotation": [-30, -60, -30],
+			"translation": [3, 1, 0]
+		},
+		"firstperson_lefthand": {
+			"rotation": [-30, -60, -30],
+			"translation": [3, 1, 0]
+		},
+		"ground": {
+			"rotation": [90, 40, 0]
+		},
+		"gui": {
+			"rotation": [30, -165, 45],
+			"scale": [1.5, 1.5, 1.5]
+		},
+		"head": {
+			"rotation": [0, 60, 0],
+			"translation": [0, 10, 0]
+		},
+		"fixed": {
+			"rotation": [-30, 30, 45],
+			"translation": [0, 0, -1],
+			"scale": [1.5, 1.5, 1.5]
+		},
+		"on_shelf": {
+			"rotation": [45, -135, 60],
+			"scale": [2, 2, 2]
+		}
+	}
+}

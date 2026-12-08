@@ -1,0 +1,84 @@
+{
+	"format_version": "26.3",
+	"credit": "Made with Blockbench",
+	"parent": "item/temp_dust_pos",
+	"texture_size": [32, 16],
+	"textures": {
+		"0": "item/blaze_powder",
+		"1": "item/blaze_powder_a"
+	},
+	"elements": [
+		{
+			"from": [5, 7, 5],
+			"to": [11, 8, 11],
+			"rotation": {"angle": 0, "axis": "y", "origin": [8, 8.5, 9]},
+			"faces": {
+				"north": {"uv": [6, 6, 3, 7], "texture": "#0"},
+				"east": {"uv": [9, 6, 6, 7], "texture": "#0"},
+				"south": {"uv": [12, 6, 9, 7], "texture": "#0"},
+				"west": {"uv": [3, 6, 0, 7], "texture": "#0"},
+				"up": {"uv": [3, 6, 6, 0], "texture": "#0"},
+				"down": {"uv": [6, 0, 9, 6], "texture": "#0"}
+			}
+		},
+		{
+			"from": [6, 6, 6],
+			"to": [10, 7, 10],
+			"rotation": {"angle": 0, "axis": "y", "origin": [8, 6.5, 9]},
+			"faces": {
+				"north": {"uv": [4, 11, 2, 12], "texture": "#0"},
+				"east": {"uv": [6, 11, 4, 12], "texture": "#0"},
+				"south": {"uv": [8, 11, 6, 12], "texture": "#0"},
+				"west": {"uv": [2, 11, 0, 12], "texture": "#0"},
+				"up": {"uv": [2, 11, 4, 7], "texture": "#0"},
+				"down": {"uv": [4, 7, 6, 11], "texture": "#0"}
+			}
+		},
+		{
+			"from": [5, 8, 5],
+			"to": [11, 12, 5],
+			"rotation": {"angle": 0, "axis": "y", "origin": [8, 8, 8]},
+			"faces": {
+				"north": {"uv": [0, 2, 3, 6], "texture": "#1"},
+				"south": {"uv": [3, 2, 0, 6], "texture": "#1"}
+			}
+		},
+		{
+			"from": [5, 8, 5],
+			"to": [11, 12, 5],
+			"rotation": {"x": 0, "y": -90, "z": 0, "origin": [8, 8, 8]},
+			"faces": {
+				"north": {"uv": [0, 2, 3, 6], "texture": "#1"},
+				"south": {"uv": [3, 2, 0, 6], "texture": "#1"}
+			}
+		},
+		{
+			"from": [5, 8, 5],
+			"to": [11, 12, 5],
+			"rotation": {"x": 0, "y": -180, "z": 0, "origin": [8, 8, 8]},
+			"faces": {
+				"north": {"uv": [0, 2, 3, 6], "texture": "#1"},
+				"south": {"uv": [3, 2, 0, 6], "texture": "#1"}
+			}
+		},
+		{
+			"from": [5, 8, 5],
+			"to": [11, 12, 5],
+			"rotation": {"x": 0, "y": 90, "z": 0, "origin": [8, 8, 8]},
+			"faces": {
+				"north": {"uv": [0, 2, 3, 6], "texture": "#1"},
+				"south": {"uv": [3, 2, 0, 6], "texture": "#1"}
+			}
+		}
+	],
+	"display": {
+		"gui": {
+			"rotation": [30, 135, 0],
+			"scale": [1.5, 1.5, 1.5]
+		},
+		"fixed": {},
+		"on_shelf": {
+			"scale": [1.5, 1.5, 1.5]
+		}
+	}
+}

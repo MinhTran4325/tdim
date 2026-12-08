@@ -1,0 +1,62 @@
+{
+	"format_version": "26.3",
+	"credit": "Made with Blockbench",
+	"parent": "item/temp_dust_pos",
+	"texture_size": [32, 32],
+	"textures": {
+		"0": "item/gunpowder",
+		"particle": "item/gunpowder"
+	},
+	"elements": [
+		{
+			"from": [6.5, 8, 6.5],
+			"to": [9.5, 9, 9.5],
+			"rotation": {"angle": 0, "axis": "y", "origin": [8, 7.5, 8]},
+			"faces": {
+				"north": {"uv": [1.5, 12.5, 3, 13], "texture": "#0"},
+				"east": {"uv": [0, 12.5, 1.5, 13], "texture": "#0"},
+				"south": {"uv": [4.5, 12.5, 6, 13], "texture": "#0"},
+				"west": {"uv": [3, 12.5, 4.5, 13], "texture": "#0"},
+				"up": {"uv": [3, 12.5, 1.5, 11], "texture": "#0"}
+			}
+		},
+		{
+			"from": [5, 6, 4],
+			"to": [11, 7, 12],
+			"rotation": {"angle": 0, "axis": "y", "origin": [8, 7.5, 8]},
+			"faces": {
+				"north": {"uv": [7, 4, 4, 4.5], "texture": "#0"},
+				"east": {"uv": [11, 4, 7, 4.5], "texture": "#0"},
+				"south": {"uv": [14, 4, 11, 4.5], "texture": "#0"},
+				"west": {"uv": [4, 4, 0, 4.5], "texture": "#0"},
+				"up": {"uv": [4, 4, 7, 0], "texture": "#0"},
+				"down": {"uv": [7, 0, 10, 4], "texture": "#0"}
+			}
+		},
+		{
+			"from": [4, 6, 5],
+			"to": [12, 7, 11],
+			"rotation": {"angle": 0, "axis": "y", "origin": [8, 7.5, 8]},
+			"faces": {
+				"north": {"uv": [7, 7.5, 3, 8], "texture": "#0"},
+				"east": {"uv": [10, 7.5, 7, 8], "texture": "#0"},
+				"south": {"uv": [14, 7.5, 10, 8], "texture": "#0"},
+				"west": {"uv": [3, 7.5, 0, 8], "texture": "#0"},
+				"up": {"uv": [3, 7.5, 7, 4.5], "texture": "#0"},
+				"down": {"uv": [7, 4.5, 11, 7.5], "texture": "#0"}
+			}
+		},
+		{
+			"from": [5.5, 7, 5.5],
+			"to": [10.5, 8, 10.5],
+			"rotation": {"angle": 0, "axis": "y", "origin": [7.5, 7.5, 8.5]},
+			"faces": {
+				"north": {"uv": [5, 10.5, 2.5, 11], "texture": "#0"},
+				"east": {"uv": [7.5, 10.5, 5, 11], "texture": "#0"},
+				"south": {"uv": [10, 10.5, 7.5, 11], "texture": "#0"},
+				"west": {"uv": [2.5, 10.5, 0, 11], "texture": "#0"},
+				"up": {"uv": [2.5, 10.5, 5, 8], "texture": "#0"}
+			}
+		}
+	]
+}

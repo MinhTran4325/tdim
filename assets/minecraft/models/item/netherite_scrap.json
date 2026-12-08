@@ -1,0 +1,74 @@
+{
+	"format_version": "26.3",
+	"credit": "Made with Blockbench",
+	"textures": {
+		"0": "item/netherite_scrap",
+		"particle": "item/netherite_scrap"
+	},
+	"elements": [
+		{
+			"from": [5, 8.2156, 7.40433],
+			"to": [9, 9.2156, 10.40433],
+			"rotation": {"x": -67.5, "y": 0, "z": 0, "origin": [8, 8.34829, 7.98045]},
+			"faces": {
+				"north": {"uv": [3, 3, 7, 4], "texture": "#0"},
+				"east": {"uv": [0, 3, 3, 4], "texture": "#0"},
+				"south": {"uv": [10, 3, 14, 4], "texture": "#0"},
+				"west": {"uv": [7, 3, 10, 4], "texture": "#0"},
+				"up": {"uv": [7, 3, 3, 0], "texture": "#0"},
+				"down": {"uv": [11, 0, 7, 3], "texture": "#0"}
+			}
+		},
+		{
+			"from": [7, 7.48097, 5.55657],
+			"to": [11, 8.48097, 8.55657],
+			"rotation": {"x": -67.5, "y": 0, "z": 0, "origin": [8, 8.34829, 7.98045]},
+			"faces": {
+				"north": {"uv": [3, 7, 7, 8], "texture": "#0"},
+				"east": {"uv": [0, 7, 3, 8], "texture": "#0"},
+				"south": {"uv": [10, 7, 14, 8], "texture": "#0"},
+				"west": {"uv": [7, 7, 10, 8], "texture": "#0"},
+				"up": {"uv": [7, 7, 3, 4], "texture": "#0"},
+				"down": {"uv": [11, 4, 7, 7], "texture": "#0"}
+			}
+		}
+	],
+	"gui_light": "front",
+	"display": {
+		"thirdperson_righthand": {
+			"rotation": [90, 0, 0],
+			"scale": [0.7, 0.7, 0.7]
+		},
+		"thirdperson_lefthand": {
+			"rotation": [90, 0, 0],
+			"scale": [0.7, 0.7, 0.7]
+		},
+		"firstperson_righthand": {
+			"rotation": [0, 135, 15],
+			"translation": [3, 1, 0],
+			"scale": [0.7, 0.7, 0.7]
+		},
+		"firstperson_lefthand": {
+			"rotation": [0, 135, 15],
+			"translation": [3, 1, 0],
+			"scale": [0.7, 0.7, 0.7]
+		},
+		"ground": {
+			"rotation": [81, 0, 0]
+		},
+		"gui": {
+			"rotation": [0, 165, 0],
+			"scale": [2, 2, 2]
+		},
+		"head": {
+			"translation": [0, 8, 0]
+		},
+		"fixed": {
+			"scale": [1.5, 1.5, 1.5]
+		},
+		"on_shelf": {
+			"rotation": [0, 180, 0],
+			"scale": [2, 2, 2]
+		}
+	}
+}

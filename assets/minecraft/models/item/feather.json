@@ -1,0 +1,86 @@
+{
+	"format_version": "26.3",
+	"credit": "Made with Blockbench",
+	"textures": {
+		"0": "item/feather",
+		"particle": "item/feather"
+	},
+	"elements": [
+		{
+			"from": [5.5, 9.95554, 9.27974],
+			"to": [10.5, 14.95554, 9.27974],
+			"rotation": {"x": 175, "y": 0, "z": 180, "origin": [8, 6.77423, 8.63074]},
+			"faces": {
+				"north": {"uv": [0, 0, 5, 5], "texture": "#0"},
+				"south": {"uv": [0, 0, 5, 5], "texture": "#0"}
+			}
+		},
+		{
+			"from": [5.5, 6, 9],
+			"to": [10.5, 10, 9],
+			"rotation": {"x": 180, "y": 0, "z": 180, "origin": [8, 6.77423, 8.63074]},
+			"faces": {
+				"north": {"uv": [0, 5, 5, 9], "texture": "#0"},
+				"south": {"uv": [0, 5, 5, 9], "texture": "#0"}
+			}
+		},
+		{
+			"from": [6.5, 2.05482, 9.0979],
+			"to": [9.5, 6.05482, 9.0979],
+			"rotation": {"x": -172.5, "y": 0, "z": -180, "origin": [8, 6.77423, 8.63074]},
+			"faces": {
+				"north": {"uv": [1, 9, 4, 13], "texture": "#0"},
+				"south": {"uv": [1, 9, 4, 13], "texture": "#0"}
+			}
+		},
+		{
+			"from": [7.5, 0.11354, 9.50745],
+			"to": [8.5, 2.11354, 9.50745],
+			"rotation": {"x": -167.5, "y": 0, "z": -180, "origin": [8, 6.77423, 8.63074]},
+			"faces": {
+				"north": {"uv": [2, 13, 3, 15], "texture": "#0"},
+				"south": {"uv": [2, 13, 3, 15], "texture": "#0"}
+			}
+		}
+	],
+	"gui_light": "front",
+	"display": {
+		"thirdperson_righthand": {
+			"translation": [0, 2, 1],
+			"scale": [0.4, 0.4, 0.4]
+		},
+		"thirdperson_lefthand": {
+			"translation": [0, 2, 1],
+			"scale": [0.4, 0.4, 0.4]
+		},
+		"firstperson_righthand": {
+			"rotation": [-60, -60, -60],
+			"translation": [3, 3, 0],
+			"scale": [0.5, 0.5, 0.5]
+		},
+		"firstperson_lefthand": {
+			"rotation": [-60, -60, -60],
+			"translation": [3, 3, 0],
+			"scale": [0.5, 0.5, 0.5]
+		},
+		"ground": {
+			"rotation": [-90, 0, 0],
+			"scale": [0.8, 0.8, 0.8]
+		},
+		"gui": {
+			"rotation": [-30, -20, -30],
+			"scale": [1.2, 1.2, 1.2]
+		},
+		"head": {
+			"rotation": [-165, 30, 165],
+			"translation": [-7.5, 8.25, 0]
+		},
+		"fixed": {
+			"rotation": [18, 160, -45]
+		},
+		"on_shelf": {
+			"rotation": [-30, -20, -30],
+			"scale": [1.2, 1.2, 1.2]
+		}
+	}
+}

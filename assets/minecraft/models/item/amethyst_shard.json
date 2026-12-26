@@ -2,8 +2,7 @@
 	"format_version": "26.3",
 	"credit": "Made with Blockbench",
 	"textures": {
-		"0": "item/amethyst_shard",
-		"particle": "item/amethyst_shard"
+		"0": "item/amethyst_shard"
 	},
 	"elements": [
 		{

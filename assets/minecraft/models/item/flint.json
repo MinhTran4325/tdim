@@ -2,8 +2,7 @@
 	"format_version": "26.3",
 	"credit": "Made with Blockbench",
 	"textures": {
-		"0": "item/flint",
-		"particle": "item/flint"
+		"0": "item/flint"
 	},
 	"elements": [
 		{
